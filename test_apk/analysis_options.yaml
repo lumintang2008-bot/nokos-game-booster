@@ -1,0 +1,10 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    - camel_case_types
+    - library_names
+    - file_names
+    - unnecessary_new
+    - unnecessary_const
+    - prefer_const_constructors
